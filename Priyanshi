@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For You 💖</title>
+  <style>
+    body {
+      height: 100vh;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      font-family: 'Arial', sans-serif;
+      overflow: hidden;
+    }
+    .box {
+      text-align: center;
+      background: white;
+      padding: 30px 25px;
+      border-radius: 22px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+      max-width: 320px;
+    }
+    h1 {
+      color: #ff4d6d;
+      margin-bottom: 10px;
+    }
+    p {
+      font-size: 15px;
+      color: #555;
+      margin-bottom: 25px;
+    }
+    button {
+      padding: 12px 26px;
+      font-size: 18px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      position: relative;
+    }
+    #yes {
+      background: #ff4d6d;
+      color: white;
+      margin-right: 15px;
+    }
+    #no {
+      background: #aaa;
+      color: white;
+      position: absolute;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box">
+    <!-- 🔴 CHANGE NAME HERE -->
+    <h1>Hey Priyanshi 💕</h1>
+
+    <!-- 🔴 CHANGE NOTE HERE -->
+    <p>
+      I don’t know how to say this perfectly,  
+      but my days feel better with you in them 🥹  
+      So I just want to ask…
+    </p>
+
+    <h2 style="color:#ff4d6d;">Will you be my Valentine? 🌹</h2>
+
+    <br>
+
+    <button id="yes" onclick="yesClicked()">YES 😍</button>
+    <button id="no">NO 🙄</button>
+  </div>
+
+  <script>
+    const noBtn = document.getElementById("no");
+
+    noBtn.addEventListener("mouseover", () => {
+      const x = Math.random() * (window.innerWidth - 120);
+      const y = Math.random() * (window.innerHeight - 120);
+      noBtn.style.left = x + "px";
+      noBtn.style.top = y + "px";
+    });
+
+    function yesClicked() {
+      document.body.innerHTML = `
+        <div style="text-align:center;">
+          <h1 style="color:white; font-size:38px;">Yayyy! 💍❤️</h1>
+          <p style="color:white; font-size:20px;">
+            You just made me the happiest person 😘<br>
+            Happy Valentine’s Day 💖
+          </p>
+        </div>`;
+    }
+  </script>
+
+</body>
+</html>
